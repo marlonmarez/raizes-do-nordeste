@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro | Raízes do Nordeste</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <main class="pagina-conta">
+
+        <section class="caixa-conta">
+
+            <a href="../index.html">
+                <img src="../assets/img/logo.png"
+                     class="logo-conta"
+                     alt="Raízes do Nordeste">
+            </a>
+
+            <h1>Crie sua conta</h1>
+
+            <p class="descricao-conta">
+                Faça parte do Raízes do Nordeste e aproveite
+                nosso programa de fidelidade.
+            </p>
+
+            <form id="form-cadastro">
+
+                <div class="campo-checkout">
+                    <label for="nome">Nome completo</label>
+                    <input type="text" id="nome"
+                           value="João Silva" readonly required>
+                </div>
+
+                <div class="campo-checkout">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email"
+                           value="cliente@exemplo.com" readonly required>
+                </div>
+
+                <div class="campo-checkout">
+                    <label for="telefone">Telefone</label>
+                    <input type="tel" id="telefone"
+                           value="(00) 90000-0000" readonly required>
+                </div>
+
+                <div class="campo-checkout">
+                    <label for="senha">Senha</label>
+                    <input type="password" id="senha"
+                           value="123456" readonly required>
+                </div>
+
+                <div class="campo-checkout">
+                    <label for="confirmar-senha">
+                        Confirmar senha
+                    </label>
+
+                    <input type="password"
+                           id="confirmar-senha"
+                           value="123456" readonly required>
+                </div>
+
+                <label class="aceite-conta">
+
+                    <input type="checkbox"
+                           id="aceite-cadastro" required>
+
+                    <span>
+                        Li e aceito a
+                        <a href="privacidade.html" target="_blank">
+                            política de privacidade.
+                        </a>
+                    </span>
+
+                </label>
+
+                <button type="submit" class="botao botao-conta">
+                    Criar minha conta
+                </button>
+
+            </form>
+
+            <p class="link-conta">
+                Já possui uma conta?
+                <a href="login.html">Entrar</a>
+            </p>
+
+            <div class="aviso-conta">
+                Ambiente demonstrativo. Os dados são fictícios
+                e já estão preenchidos para facilitar os testes.
+            </div>
+
+            <a href="../index.html" class="voltar-conta">
+                Voltar para o início
+            </a>
+
+        </section>
+
+    </main>
+
+    <script src="../js/conta.js"></script>
+
+</body>
+
+</html>

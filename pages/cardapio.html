@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardápio | Raízes do Nordeste</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <header class="cabecalho">
+        <div class="container unidades-cabecalho">
+
+            <a href="../index.html">
+                <img src="../assets/img/logo.png"
+                     alt="Raízes do Nordeste"
+                     class="logo-unidades">
+            </a>
+
+            <nav class="nav-unidades">
+                <a href="../index.html">Início</a>
+                <a href="cardapio.html" class="link-atual">Cardápio</a>
+                <a href="unidades.html">Unidades</a>
+                <a href="conta.html">Minha conta</a>
+                <a href="fidelidade.html">Fidelidade</a>
+
+                <a href="carrinho.html" class="link-carrinho">
+                    Carrinho <span id="contador-carrinho">0</span>
+                </a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="container pagina-cardapio">
+
+        <div class="titulo-unidades">
+            <span>NOSSOS SABORES</span>
+            <h1>Nosso cardápio</h1>
+            <p>Conheça os sabores e tradições da culinária nordestina.</p>
+        </div>
+
+        <div class="unidade-atual">
+
+            <div>
+                <small>Unidade selecionada</small>
+                <h3 id="nome-unidade"></h3>
+                <p id="tempo-unidade"></p>
+            </div>
+
+            <a href="unidades.html" class="alterar-unidade">
+                Alterar unidade
+            </a>
+
+        </div>
+
+        <div class="pesquisa-cardapio">
+
+            <input type="search"
+                id="pesquisa-produto"
+                placeholder="Buscar no cardápio..."
+                aria-label="Buscar produtos">
+
+        </div>
+
+        <div class="filtros-cardapio">
+
+            <button class="filtro ativo" onclick="filtrar('todos', this)">
+                Todos
+            </button>
+
+            <button class="filtro" onclick="filtrar('regionais', this)">
+                Especialidades regionais
+            </button>
+
+            <button class="filtro" onclick="filtrar('principais', this)">
+                Pratos principais
+            </button>
+
+            <button class="filtro" onclick="filtrar('lanches', this)">
+                Café da manhã e lanches
+            </button>
+
+            <button class="filtro" onclick="filtrar('sobremesas', this)">
+                Sobremesas
+            </button>
+
+            <button class="filtro" onclick="filtrar('bebidas', this)">
+                Bebidas
+            </button>
+
+        </div>
+
+        <div id="lista-produtos"></div>
+
+        <div class="final-cardapio">
+            <a href="carrinho.html" class="botao">
+                Ver meu carrinho
+            </a>
+        </div>
+
+        <div id="mensagem-produto" role="status"></div>
+
+    </main>
+
+    <footer class="rodape">
+        <div class="container rodape-conteudo">
+
+            <div class="rodape-coluna">
+                <h3>Raízes do Nordeste</h3>
+                <p>Culinária regional</p>
+                <p>Tradição, cultura e sabor em cada prato.</p>
+            </div>
+
+            <div class="rodape-coluna">
+                <h3>Navegação</h3>
+                <a href="../index.html">Início</a>
+                <a href="cardapio.html">Cardápio</a>
+                <a href="unidades.html">Nossas unidades</a>
+                <a href="fidelidade.html">Fidelidade</a>
+            </div>
+
+            <div class="rodape-coluna">
+                <h3>Nossas unidades</h3>
+                <p>Salvador - BA | Rio Vermelho</p>
+                <p>João Pessoa - PB | Manaíra</p>
+                <p>Recife - PE | Parnamirim</p>
+            </div>
+
+        </div>
+
+        <div class="container rodape-inferior">
+            <p>&copy; 2026 Raízes do Nordeste.</p>
+            <a href="privacidade.html">Política de privacidade</a>
+        </div>
+
+        <p class="rodape-academico">
+            Projeto acadêmico demonstrativo.
+        </p>
+    </footer>
+
+    <script src="../data/unidades.js"></script>
+    <script src="../data/produtos.js"></script>
+    <script src="../js/cardapio.js"></script>
+
+</body>
+</html>

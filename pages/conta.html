@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Conta | Raízes do Nordeste</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+
+        <div class="container unidades-cabecalho">
+
+            <a href="../index.html">
+                <img src="../assets/img/logo.png"
+                     class="logo-unidades"
+                     alt="Raízes do Nordeste">
+            </a>
+
+            <nav class="nav-unidades">
+                <a href="../index.html">Início</a>
+                <a href="cardapio.html">Cardápio</a>
+                <a href="unidades.html">Unidades</a>
+                <a href="fidelidade.html">Fidelidade</a>
+                <a href="conta.html" class="link-atual">Minha conta</a>
+
+                <a href="carrinho.html" class="link-carrinho">
+                    Carrinho
+                    <span id="contador-carrinho">0</span>
+                </a>
+            </nav>
+
+        </div>
+
+    </header>
+
+    <main class="container pagina-perfil" id="pagina-perfil" hidden>
+
+        <div class="titulo-carrinho">
+            <span class="legenda">ÁREA DO CLIENTE</span>
+            <h1>Minha conta</h1>
+            <p>Consulte seus dados e acompanhe seus benefícios.</p>
+        </div>
+
+        <div class="layout-perfil">
+
+            <section class="dados-perfil">
+
+                <div class="avatar-perfil">JS</div>
+
+                <h2 id="nome-perfil">João Silva</h2>
+
+                <p class="descricao-conta">
+                    Cliente demonstrativo
+                </p>
+
+                <div class="campo-perfil">
+                    <span>Nome completo</span>
+                    <strong id="perfil-nome"></strong>
+                </div>
+
+                <div class="campo-perfil">
+                    <span>E-mail</span>
+                    <strong id="perfil-email"></strong>
+                </div>
+
+                <div class="campo-perfil">
+                    <span>Telefone</span>
+                    <strong id="perfil-telefone"></strong>
+                </div>
+
+                <button id="sair-conta" class="botao-sair">
+                    Sair da conta
+                </button>
+
+            </section>
+
+            <section class="acoes-perfil">
+
+                <article class="card-perfil">
+
+                    <h2>Meus pedidos</h2>
+
+                    <p>Consulte o andamento do seu último pedido.</p>
+
+                    <a href="acompanhamento.html" class="botao">
+                        Acompanhar pedido
+                    </a>
+
+                </article>
+
+                <article class="card-perfil">
+
+                    <h2>Minha fidelidade</h2>
+
+                    <p>
+                        Consulte seus pontos acumulados
+                        e seu histórico de compras.
+                    </p>
+
+                    <a href="fidelidade.html" class="botao">
+                        Ver fidelidade
+                    </a>
+
+                </article>
+
+                <article class="card-perfil">
+
+                    <h2>Privacidade</h2>
+
+                    <p>Entenda como seus dados são utilizados.</p>
+
+                    <a href="privacidade.html" class="botao">
+                        Política de privacidade
+                    </a>
+
+                </article>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <footer class="rodape">
+
+        <div class="container rodape-conteudo">
+
+            <div class="rodape-coluna">
+                <h3>Raízes do Nordeste</h3>
+                <p>Tradição e sabor da culinária nordestina.</p>
+            </div>
+
+            <div class="rodape-coluna">
+                <h3>Navegação</h3>
+                <a href="../index.html">Início</a>
+                <a href="unidades.html">Unidades</a>
+                <a href="cardapio.html">Cardápio</a>
+            </div>
+
+            <div class="rodape-coluna">
+                <h3>Informações</h3>
+                <a href="privacidade.html">Privacidade</a>
+                <a href="fidelidade.html">Fidelidade</a>
+                <p>Projeto acadêmico demonstrativo.</p>
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script src="../js/conta.js"></script>
+
+</body>
+
+</html>

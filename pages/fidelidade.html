@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fidelidade | Raízes do Nordeste</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <div class="container cabecalho-conteudo navegacao">
+
+            <a href="../index.html">
+                <img class="logo"
+                     src="../assets/img/logo.png"
+                     alt="Raízes do Nordeste">
+            </a>
+
+            <button class="menu-mobile"
+                    id="menu-mobile"
+                    aria-label="Abrir menu">☰</button>
+
+            <nav id="menu">
+                <a href="../index.html">Início</a>
+                <a href="cardapio.html">Cardápio</a>
+                <a href="unidades.html">Unidades</a>
+                <a href="conta.html">Minha conta</a>
+                <a href="fidelidade.html" class="ativo">Fidelidade</a>
+                <a href="carrinho.html">
+                    Carrinho
+                    <span id="contador-carrinho">0</span>
+                </a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="container pagina-fidelidade">
+
+        <div class="titulo-carrinho">
+            <span class="legenda">VALORIZAMOS SUA PREFERÊNCIA</span>
+            <h1>Programa de fidelidade</h1>
+            <p>Saboreie nossas tradições e acumule pontos.</p>
+        </div>
+
+        <section class="painel-fidelidade">
+
+            <div class="saldo-fidelidade">
+                <span>Seu saldo de pontos</span>
+                <strong id="saldo-pontos">0</strong>
+                <p>Pontos disponíveis</p>
+            </div>
+
+            <div class="info-fidelidade">
+                <h2>Como funciona?</h2>
+
+                <p>A cada R$ 10,00 em produtos de um pedido
+                   concluído, você ganha 1 ponto de fidelidade.</p>
+
+                <p>Os pontos são creditados automaticamente
+                   após a conclusão do pedido.</p>
+
+                <a href="unidades.html" class="botao">
+                    Fazer novo pedido
+                </a>
+            </div>
+
+        </section>
+
+        <section class="estatisticas-fidelidade">
+
+            <article class="estatistica-fidelidade">
+                <span>Pedidos concluídos</span>
+                <strong id="total-pedidos">0</strong>
+            </article>
+
+            <article class="estatistica-fidelidade">
+                <span>Total em produtos</span>
+                <strong id="total-gasto">R$ 0,00</strong>
+            </article>
+
+            <article class="estatistica-fidelidade">
+                <span>Pontos acumulados</span>
+                <strong id="total-pontos">0</strong>
+            </article>
+
+        </section>
+
+        <section class="recompensas-fidelidade">
+
+            <h2>Troque seus pontos</h2>
+
+            <p>Utilize seus pontos para resgatar recompensas.</p>
+
+            <div id="lista-recompensas"></div>
+
+            <p id="mensagem-resgate" role="status"></p>
+
+        </section>
+
+        <section class="historico-fidelidade">
+
+            <h2>Histórico de resgates</h2>
+
+            <div id="historico-resgates"></div>
+
+        </section>
+
+        <section class="historico-fidelidade">
+
+            <h2>Histórico de pedidos</h2>
+
+            <p id="historico-vazio" hidden>
+                Você ainda não possui pedidos registrados.
+            </p>
+
+            <div id="lista-historico"></div>
+
+        </section>
+
+        <p class="aviso-checkout">
+            Programa de fidelidade demonstrativo.
+            Os pontos não possuem valor monetário e são
+            armazenados apenas neste navegador.
+        </p>
+
+    </main>
+
+    <footer class="rodape">
+
+        <div class="container rodape-conteudo">
+
+            <div class="rodape-coluna">
+                <h3>Raízes do Nordeste</h3>
+                <p>Tradição e sabor da culinária nordestina.</p>
+            </div>
+
+            <div class="rodape-coluna">
+                <h3>Navegação</h3>
+                <a href="../index.html">Início</a>
+                <a href="cardapio.html">Cardápio</a>
+                <a href="unidades.html">Unidades</a>
+            </div>
+
+            <div class="rodape-coluna">
+                <h3>Informações</h3>
+                <a href="fidelidade.html">Programa de fidelidade</a>
+                <a href="privacidade.html">Política de privacidade</a>
+                <p>Projeto acadêmico demonstrativo.</p>
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/fidelidade.js"></script>
+
+</body>
+
+</html>

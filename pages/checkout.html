@@ -1,0 +1,316 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finalizar pedido | Raízes do Nordeste</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <div class="container cabecalho-conteudo navegacao">
+
+            <a href="../index.html">
+                <img class="logo"
+                     src="../assets/img/logo.png"
+                     alt="Raízes do Nordeste">
+            </a>
+
+            <button class="menu-mobile"
+                    id="menu-mobile"
+                    aria-label="Abrir menu">☰</button>
+
+            <nav id="menu">
+                <a href="../index.html">Início</a>
+                <a href="cardapio.html">Cardápio</a>
+                <a href="unidades.html">Unidades</a>
+                <a href="conta.html">Minha conta</a>
+                <a href="fidelidade.html">Fidelidade</a>
+                <a href="carrinho.html">
+                    Carrinho
+                    <span id="contador-carrinho">0</span>
+                </a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="container pagina-checkout">
+
+        <div class="titulo-carrinho">
+            <span class="legenda">ÚLTIMA ETAPA</span>
+            <h1>Finalizar pedido</h1>
+            <p id="unidade-checkout"></p>
+        </div>
+
+        <form id="form-checkout" class="layout-checkout">
+
+            <div class="checkout-formulario">
+
+                <section class="bloco-checkout">
+
+                    <h2>1. Como deseja receber?</h2>
+
+                    <div class="opcoes-recebimento">
+
+                        <label class="opcao-checkout">
+                            <input type="radio"
+                                   name="recebimento"
+                                   value="entrega"
+                                   checked>
+
+                            <span>
+                                <strong>Entrega</strong>
+                                <small id="tempo-entrega"></small>
+                            </span>
+                        </label>
+
+                        <label class="opcao-checkout">
+                            <input type="radio"
+                                   name="recebimento"
+                                   value="retirada">
+
+                            <span>
+                                <strong>Retirada na unidade</strong>
+                                <small id="tempo-retirada"></small>
+                            </span>
+                        </label>
+
+                    </div>
+
+                    <p id="endereco-retirada"
+                       class="aviso-checkout" hidden></p>
+
+                </section>
+
+                <section class="bloco-checkout">
+
+                    <h2>2. Seus dados</h2>
+
+                    <div class="campo-checkout">
+                        <label for="nome">Nome do cliente</label>
+                        <input type="text"
+                               id="nome"
+                               placeholder="Informe um nome fictício"
+                               maxlength="80"
+                               required>
+                    </div>
+
+                    <div id="campos-entrega">
+
+                        <div class="linha-campos">
+
+                            <div class="campo-checkout">
+                                <label for="endereco">Endereço</label>
+                                <input type="text"
+                                       id="endereco"
+                                       placeholder="Rua ou avenida"
+                                       maxlength="120"
+                                       required>
+                            </div>
+
+                            <div class="campo-checkout campo-numero">
+                                <label for="numero">Número</label>
+                                <input type="text"
+                                       id="numero"
+                                       placeholder="Nº"
+                                       maxlength="15"
+                                       required>
+                            </div>
+
+                        </div>
+
+                        <div class="campo-checkout">
+                            <label for="bairro">Bairro</label>
+                            <input type="text"
+                                   id="bairro"
+                                   maxlength="80"
+                                   required>
+                        </div>
+
+                        <div class="campo-checkout">
+                            <label for="complemento">
+                                Complemento (opcional)
+                            </label>
+
+                            <input type="text"
+                                   id="complemento"
+                                   placeholder="Apartamento, referência..."
+                                   maxlength="120">
+                        </div>
+
+                    </div>
+
+                    <p class="aviso-checkout">
+                        Utilize apenas dados fictícios.
+                        Este site é um projeto acadêmico demonstrativo.
+                    </p>
+
+                </section>
+
+                <section class="bloco-checkout">
+
+                    <h2>3. Forma de pagamento</h2>
+
+                    <div class="opcoes-pagamento">
+
+                        <label class="opcao-checkout">
+                            <input type="radio"
+                                   name="pagamento"
+                                   value="Pix"
+                                   required>
+                            <strong>Pix</strong>
+                        </label>
+
+                        <label class="opcao-checkout">
+                            <input type="radio"
+                                   name="pagamento"
+                                   value="Cartão">
+                            <strong>Cartão</strong>
+                        </label>
+
+                        <label class="opcao-checkout">
+                            <input type="radio"
+                                   name="pagamento"
+                                   value="Dinheiro">
+                            <strong>Dinheiro</strong>
+                        </label>
+
+                    </div>
+
+                    <div class="campo-checkout">
+
+                        <label for="simulacao-pagamento">
+                            Resultado da simulação
+                        </label>
+
+                        <select id="simulacao-pagamento">
+                            <option value="aprovado">Pagamento aprovado</option>
+                            <option value="recusado">Pagamento recusado</option>
+                        </select>
+
+                        <small>
+                            Pagamento processado por um serviço externo simulado.
+                            Nenhuma cobrança real será realizada.
+                        </small>
+
+                    </div>
+
+                    <p class="aviso-checkout">
+                        Pagamento exclusivamente simulado.
+                        Nenhum valor será cobrado.
+                    </p>
+
+                </section>
+
+                <section class="bloco-checkout">
+
+                    <h2>4. Privacidade</h2>
+
+                    <label class="aceite-privacidade">
+
+                        <input type="checkbox"
+                               id="aceite-privacidade"
+                               required>
+
+                        <span>
+                            Estou ciente de que este pedido é demonstrativo
+                            e li a
+                            <a href="privacidade.html"
+                               target="_blank"
+                               rel="noopener">
+                                Política de privacidade.
+                            </a>
+                        </span>
+
+                    </label>
+
+                </section>
+
+                <a href="carrinho.html" class="continuar-comprando">
+                    ← Voltar ao carrinho
+                </a>
+
+            </div>
+
+            <aside class="resumo-carrinho">
+
+                <h2>Resumo do pedido</h2>
+
+                <div id="produtos-checkout"></div>
+
+                <div class="linha-resumo">
+                    <span>Subtotal</span>
+                    <strong id="subtotal-checkout">R$ 0,00</strong>
+                </div>
+
+                <div class="linha-resumo">
+                    <span>Taxa de entrega</span>
+                    <strong id="taxa-checkout">R$ 0,00</strong>
+                </div>
+
+                <div class="linha-resumo total-carrinho">
+                    <strong>Total</strong>
+                    <strong id="total-checkout">R$ 0,00</strong>
+                </div>
+
+                <p id="erro-checkout"
+                   class="erro-checkout"
+                   role="alert"
+                   hidden></p>
+
+                <button type="submit"
+                        id="confirmar-pedido"
+                        class="botao botao-finalizar">
+                    Confirmar pedido
+                </button>
+
+                <p class="aviso-carrinho">
+                    Seu pedido será confirmado de forma simulada.
+                </p>
+
+            </aside>
+
+        </form>
+
+    </main>
+
+    <footer class="rodape">
+
+        <div class="container rodape-conteudo">
+
+            <div class="rodape-coluna">
+                <h3>Raízes do Nordeste</h3>
+                <p>Tradição e sabor da culinária nordestina.</p>
+            </div>
+
+            <div class="rodape-coluna">
+                <h3>Navegação</h3>
+                <a href="../index.html">Início</a>
+                <a href="cardapio.html">Cardápio</a>
+                <a href="unidades.html">Unidades</a>
+            </div>
+
+            <div class="rodape-coluna">
+                <h3>Informações</h3>
+                <a href="fidelidade.html">Programa de fidelidade</a>
+                <a href="privacidade.html">Política de privacidade</a>
+                <p>Projeto acadêmico demonstrativo.</p>
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script src="../data/unidades.js"></script>
+    <script src="../data/produtos.js"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/checkout.js"></script>
+
+</body>
+
+</html>

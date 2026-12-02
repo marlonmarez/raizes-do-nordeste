@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raízes do Nordeste | Culinária Regional</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="cabecalho">
+        <div class="container navegacao">
+
+            <a href="index.html">
+                <img src="assets/img/logo.png"
+                     alt="Raízes do Nordeste"
+                     class="logo">
+            </a>
+
+            <button class="menu-mobile" id="botao-menu"
+                    aria-label="Abrir menu"
+                    aria-expanded="false">
+                &#9776;
+            </button>
+
+            <nav id="menu">
+                <a href="index.html" class="ativo">Início</a>
+                <a href="pages/cardapio.html">Cardápio</a>
+                <a href="pages/unidades.html">Unidades</a>
+                <a href="pages/fidelidade.html">Fidelidade</a>
+                <a href="pages/conta.html">Minha conta</a>
+                <a href="pages/carrinho.html" class="link-carrinho">
+                    Carrinho
+                    <span id="quantidade-carrinho">0</span>
+                </a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Carrossel de destaques -->
+        <section class="banner" id="banner">
+
+            <div class="carrossel-imagens" id="carrossel-imagens">
+                <img src="assets/img/banners/banner-salvador.png"
+                    alt="Acarajé baiano">
+
+                <img src="assets/img/banners/banner-joao-pessoa.png"
+                    alt="Rubacão paraibano">
+
+                <img src="assets/img/banners/banner-recife.png"
+                    alt="Escondidinho de charque">
+            </div>
+
+            <div class="container banner-conteudo">
+                <span class="banner-legenda" id="banner-legenda">
+                    SABORES DA BAHIA
+                </span>
+
+                <h1 id="banner-titulo">
+                    O verdadeiro sabor do Nordeste
+                </h1>
+
+                <p id="banner-descricao">
+                    Conheça nossas receitas tradicionais,
+                    preparadas com carinho e ingredientes regionais.
+                </p>
+
+                <a href="pages/unidades.html" class="botao">
+                    Fazer pedido
+                </a>
+            </div>
+
+            <button class="seta anterior" id="anterior"
+                    aria-label="Banner anterior">
+                &#10094;
+            </button>
+
+            <button class="seta proximo" id="proximo"
+                    aria-label="Próximo banner">
+                &#10095;
+            </button>
+
+            <div class="indicadores">
+                <button class="indicador selecionado"
+                        aria-label="Banner de Salvador"></button>
+                <button class="indicador"
+                        aria-label="Banner de João Pessoa"></button>
+                <button class="indicador"
+                        aria-label="Banner de Recife"></button>
+            </div>
+
+        </section>
+
+        <!-- Pratos em destaque -->
+        <section class="secao container">
+
+            <div class="titulo-secao">
+                <span>NOSSA CULINÁRIA</span>
+                <h2>Sabores que contam histórias</h2>
+                <p>Conheça alguns dos nossos pratos especiais.</p>
+            </div>
+
+            <div class="grade-cards">
+
+                <article class="card">
+                    <img src="assets/img/produtos/baiao-de-dois.png"
+                         alt="Baião de dois" loading="lazy">
+
+                    <div class="card-conteudo">
+                        <h3>Baião de dois</h3>
+                        <p>Arroz, feijão, carne de sol e queijo coalho.</p>
+                        <strong class="preco">R$ 24,90</strong>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="assets/img/produtos/carne-sol-macaxeira.png"
+                         alt="Carne de sol com macaxeira" loading="lazy">
+
+                    <div class="card-conteudo">
+                        <h3>Carne de sol com macaxeira</h3>
+                        <p>Carne de sol acebolada com macaxeira cozida.</p>
+                        <strong class="preco">R$ 29,90</strong>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="assets/img/produtos/galinha-caipira.png"
+                         alt="Galinha caipira com pirão" loading="lazy">
+
+                    <div class="card-conteudo">
+                        <h3>Galinha caipira com pirão</h3>
+                        <p>Galinha caipira ao molho acompanhada de pirão.</p>
+                        <strong class="preco">R$ 32,90</strong>
+                    </div>
+                </article>
+
+            </div>
+
+            <div class="centralizar">
+                <a href="pages/cardapio.html" class="botao">
+                    Ver cardápio completo
+                </a>
+            </div>
+
+        </section>
+
+        <!-- Nossas unidades -->
+        <section class="secao secao-unidades">
+
+            <div class="container">
+
+                <div class="titulo-secao">
+                    <span>ESTAMOS PERTO DE VOCÊ</span>
+                    <h2>Nossas unidades</h2>
+                    <p>Escolha uma unidade e conheça seus sabores.</p>
+                </div>
+
+                <div class="grade-cards">
+
+                    <article class="card">
+                        <img src="assets/img/unidades/salvador.png"
+                             alt="Salvador, Bahia" loading="lazy">
+
+                        <div class="card-conteudo">
+                            <h3>Salvador - BA</h3>
+                            <p>Rio Vermelho</p>
+                            <a href="pages/unidades.html" class="botao">
+                                Escolher unidade
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <img src="assets/img/unidades/joao-pessoa.png"
+                             alt="João Pessoa, Paraíba" loading="lazy">
+
+                        <div class="card-conteudo">
+                            <h3>João Pessoa - PB</h3>
+                            <p>Manaíra</p>
+                            <a href="pages/unidades.html" class="botao">
+                                Escolher unidade
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <img src="assets/img/unidades/recife.png"
+                             alt="Recife, Pernambuco" loading="lazy">
+
+                        <div class="card-conteudo">
+                            <h3>Recife - PE</h3>
+                            <p>Parnamirim</p>
+                            <a href="pages/unidades.html" class="botao">
+                                Escolher unidade
+                            </a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="rodape">
+    <div class="container rodape-conteudo">
+
+        <div class="rodape-coluna">
+            <h3>Raízes do Nordeste</h3>
+            <p>Culinária regional</p>
+            <p>Tradição, cultura e sabor em cada prato.</p>
+        </div>
+
+        <div class="rodape-coluna">
+            <h3>Navegação</h3>
+            <a href="pages/admin.html">Painel administrativo</a>
+            <a href="index.html">Início</a>
+            <a href="pages/cardapio.html">Cardápio</a>
+            <a href="pages/unidades.html">Nossas unidades</a>
+            <a href="pages/fidelidade.html">Fidelidade</a>
+        </div>
+
+        <div class="rodape-coluna">
+            <h3>Nossas unidades</h3>
+            <p>Salvador - BA | Rio Vermelho</p>
+            <p>João Pessoa - PB | Manaíra</p>
+            <p>Recife - PE | Parnamirim</p>
+        </div>
+
+    </div>
+
+    <div class="container rodape-inferior">
+        <p>&copy; 2026 Raízes do Nordeste.</p>
+
+        <a href="pages/privacidade.html">
+            Política de privacidade
+        </a>
+    </div>
+
+    <p class="rodape-academico">
+        Projeto acadêmico demonstrativo.
+    </p>
+</footer>
+
+    <script src="js/main.js"></script>
+
+</body>
+</html>

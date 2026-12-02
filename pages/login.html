@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Raízes do Nordeste</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <main class="pagina-conta">
+
+        <section class="caixa-conta">
+
+            <a href="../index.html">
+                <img src="../assets/img/logo.png"
+                     class="logo-conta"
+                     alt="Raízes do Nordeste">
+            </a>
+
+            <h1>Bem-vindo de volta!</h1>
+
+            <p class="descricao-conta">
+                Entre na sua conta para continuar.
+            </p>
+
+            <form id="form-login">
+
+                <div class="campo-checkout">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email"
+                           value="cliente@exemplo.com" readonly required>
+                </div>
+
+                <div class="campo-checkout">
+                    <label for="senha">Senha</label>
+                    <input type="password" id="senha"
+                           value="123456" readonly required>
+                </div>
+
+                <p id="erro-login" class="erro-checkout" hidden>
+                    Credenciais inválidas.
+                </p>
+
+                <button type="submit" class="botao botao-conta">
+                    Entrar
+                </button>
+
+            </form>
+
+            <p class="link-conta">
+                Ainda não possui uma conta?
+                <a href="cadastro.html">Cadastre-se</a>
+            </p>
+
+            <div class="aviso-conta">
+                Utilize a conta demonstrativa já preenchida.
+                Nenhuma senha real será armazenada.
+            </div>
+
+            <a href="../index.html" class="voltar-conta">
+                Voltar para o início
+            </a>
+
+        </section>
+
+    </main>
+
+    <script src="../js/conta.js"></script>
+
+</body>
+
+</html>

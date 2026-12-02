@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Meu carrinho | Raízes do Nordeste</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <div class="container cabecalho-conteudo navegacao">
+
+            <a href="../index.html">
+                <img class="logo"
+                     src="../assets/img/logo.png"
+                     alt="Raízes do Nordeste">
+            </a>
+
+            <button class="menu-mobile"
+                    id="menu-mobile"
+                    aria-label="Abrir menu">
+                ☰
+            </button>
+
+            <nav id="menu">
+                <a href="../index.html">Início</a>
+                <a href="cardapio.html">Cardápio</a>
+                <a href="unidades.html">Unidades</a>
+                <a href="conta.html">Minha conta</a>
+                <a href="fidelidade.html">Fidelidade</a>
+
+                <a href="carrinho.html" class="ativo">
+                    Carrinho
+                    <span id="contador-carrinho">0</span>
+                </a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="container pagina-carrinho">
+
+        <div class="titulo-carrinho">
+            <span class="legenda">SEU PEDIDO</span>
+            <h1>Meu carrinho</h1>
+            <p id="unidade-carrinho"></p>
+        </div>
+
+        <div id="carrinho-vazio" class="carrinho-vazio" hidden>
+
+            <h2>Seu carrinho está vazio</h2>
+
+            <p>Que tal escolher algo delicioso do nosso cardápio?</p>
+
+            <a href="cardapio.html" class="botao">
+                Explorar cardápio
+            </a>
+
+        </div>
+
+        <div id="conteudo-carrinho" class="layout-carrinho" hidden>
+
+            <section>
+
+                <div id="itens-carrinho"></div>
+
+                <a href="cardapio.html" class="continuar-comprando">
+                    ← Continuar comprando
+                </a>
+
+            </section>
+
+            <aside class="resumo-carrinho">
+
+                <h2>Resumo do pedido</h2>
+
+                <div class="linha-resumo">
+                    <span>Produtos</span>
+                    <span id="total-itens">0</span>
+                </div>
+
+                <div class="linha-resumo">
+                    <span>Subtotal</span>
+                    <strong id="subtotal">R$ 0,00</strong>
+                </div>
+
+                <div class="linha-resumo">
+                    <span>Entrega</span>
+                    <span>A definir</span>
+                </div>
+
+                <div class="linha-resumo total-carrinho">
+                    <strong>Total parcial</strong>
+                    <strong id="total-carrinho">R$ 0,00</strong>
+                </div>
+
+                <p class="aviso-carrinho">
+                    A taxa de entrega será calculada na finalização do pedido.
+                </p>
+
+                <a href="checkout.html" class="botao botao-finalizar">
+                    Finalizar pedido
+                </a>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+    <footer class="rodape">
+
+        <div class="container rodape-conteudo">
+
+            <div class="rodape-coluna">
+                <h3>Raízes do Nordeste</h3>
+                <p>Tradição e sabor da culinária nordestina.</p>
+            </div>
+
+            <div class="rodape-coluna">
+                <h3>Navegação</h3>
+                <a href="../index.html">Início</a>
+                <a href="cardapio.html">Cardápio</a>
+                <a href="unidades.html">Unidades</a>
+            </div>
+
+            <div class="rodape-coluna">
+                <h3>Informações</h3>
+                <a href="fidelidade.html">Programa de fidelidade</a>
+                <a href="privacidade.html">Política de privacidade</a>
+                <p>Projeto acadêmico demonstrativo.</p>
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script src="../data/unidades.js"></script>
+    <script src="../data/produtos.js"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/carrinho.js"></script>
+
+</body>
+
+</html>

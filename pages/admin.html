@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Administração | Raízes do Nordeste</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <div class="container unidades-cabecalho">
+
+            <a href="../index.html">
+                <img src="../assets/img/logo.png"
+                     class="logo-unidades"
+                     alt="Raízes do Nordeste">
+            </a>
+
+            <nav class="nav-unidades">
+                <a href="../index.html">Início</a>
+                <a href="unidades.html">Unidades</a>
+                <a href="admin.html" class="link-atual">Administração</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="container pagina-admin">
+
+        <div class="titulo-unidades">
+            <span>GESTÃO DA REDE</span>
+            <h1>Painel administrativo</h1>
+            <p>Acompanhe os indicadores das unidades.</p>
+        </div>
+
+        <div class="estatisticas-fidelidade">
+
+            <article class="estatistica-fidelidade">
+                <p>Pedidos aprovados</p>
+                <h2 id="admin-pedidos">0</h2>
+            </article>
+
+            <article class="estatistica-fidelidade">
+                <p>Faturamento total</p>
+                <h2 id="admin-faturamento">R$ 0,00</h2>
+            </article>
+
+            <article class="estatistica-fidelidade">
+                <p>Ticket médio</p>
+                <h2 id="admin-ticket">R$ 0,00</h2>
+            </article>
+
+        </div>
+
+        <section class="historico-fidelidade">
+            <h2>Desempenho por unidade</h2>
+            <div id="admin-unidades"></div>
+        </section>
+
+        <section class="historico-fidelidade">
+            <h2>Pedidos por canal</h2>
+            <div id="admin-canais"></div>
+        </section>
+
+        <section class="historico-fidelidade">
+
+            <h2>Controle de estoque</h2>
+
+            <select id="admin-unidade">
+                <option value="salvador">Salvador</option>
+                <option value="joao-pessoa">João Pessoa</option>
+                <option value="recife">Recife</option>
+            </select>
+
+            <div id="admin-estoque"></div>
+
+        </section>
+
+        <section class="historico-fidelidade">
+            <h2>Histórico de vendas</h2>
+            <div id="admin-historico"></div>
+        </section>
+
+        <p class="aviso-unidades">
+            Painel demonstrativo com informações armazenadas
+            localmente no navegador.
+        </p>
+
+        <section class="historico-fidelidade">
+
+            <h2>Reiniciar demonstração</h2>
+
+            <p>
+                Limpe os dados armazenados e restaure
+                o estado inicial do sistema.
+            </p>
+
+            <button type="button"
+                    class="botao-reset"
+                    onclick="resetarDados()">
+
+                Resetar dados da demonstração
+
+            </button>
+
+        </section>
+
+    </main>
+
+
+
+    <footer class="rodape">
+        <div class="container rodape-inferior">
+            <p>Raízes do Nordeste — Projeto acadêmico.</p>
+        </div>
+    </footer>
+
+    <script src="../data/unidades.js"></script>
+    <script src="../data/produtos.js"></script>
+    <script src="../js/admin.js"></script>
+
+</body>
+</html>
