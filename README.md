@@ -100,8 +100,8 @@ nem solicitadas informações bancárias.
 
 ## Acesso online
 
-O endereço será disponibilizado após a publicação
-do projeto no GitHub Pages.
+- [Acessar o site](https://marlonmarez.github.io/raizes-do-nordeste/)
+- [Repositório GitHub](https://github.com/marlonmarez/raizes-do-nordeste)
 
 ## Considerações finais
 
